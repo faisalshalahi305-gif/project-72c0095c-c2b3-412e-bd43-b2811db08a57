@@ -1,0 +1,13 @@
+import { z } from 'zod';
+export const lessons = ['العمليات على الأعداد','قابلية القسمة','الكسور','الأعداد العشرية','الأسس','العمليات على الجذور','الفرق بين مربعين'];
+export const arabic = (v: string | number) => String(v).replace(/\d/g, d => '٠١٢٣٤٥٦٧٨٩'[Number(d)] ?? d);
+export const kinds = ['signs','smart_sum','repeated_sum','factor','consecutive_sum','odd_sum','even_sum','count','divisibility','remainder','units','fraction_add','fraction_multiply','fraction_divide','fraction_equation','decimal_add','decimal_multiply','decimal_divide','power_multiply','power_divide','power_power','power_equation','power_negative','root','root_add','root_simplify','difference_squares','gcd','lcm','equation','unsupported'] as const;
+export const templateSchema=z.object({variables:z.record(z.string(),z.object({min:z.number().int(),max:z.number().int()}).refine(v=>v.max>=v.min)),text:z.string().min(1),expression:z.string().min(1),steps:z.string().min(1),comparison:z.boolean()});
+export const ruleSchema = z.object({ id:z.string().uuid(), number:z.number().int().positive(), lesson:z.number().int(), title:z.string().min(1).max(300), page:z.number().int().positive(), content:z.string().min(1).max(12000), example:z.string().max(8000), solution:z.string().max(8000), kind:z.enum(kinds), approved:z.boolean(), template:templateSchema.nullable().optional(),example_expression:z.string().optional(),example_answer:z.number().nullable().optional() });
+export type Rule = z.infer<typeof ruleSchema>;
+export const questionSchema = z.object({ id:z.string().uuid(), ruleId:z.string().uuid(), ruleNumber:z.number(), ruleTitle:z.string(), text:z.string(), options:z.array(z.string()).length(4), correct:z.number().int().min(0).max(3), solution:z.string(), original:z.string(), sourceMethod:z.string(), page:z.number(), expression:z.string(), answer:z.number() });
+export type Question = z.infer<typeof questionSchema>;
+export const questionTimesSchema=z.record(z.string(),z.number().int().min(0).max(86400));
+export const attemptSchema=z.object({id:z.string().uuid(),title:z.string(),questions:z.array(questionSchema),answers:z.record(z.string(),z.number().int().min(0).max(3)),question_times:questionTimesSchema.default({}),finished:z.boolean(),score:z.number(),created_at:z.string()});
+export type Attempt=z.infer<typeof attemptSchema>;
+export function metadata(title:string,description:string) { return {meta:[{title:`${title} | منصة إتقان القواعد`},{name:'description',content:description},{property:'og:title',content:`${title} | منصة إتقان القواعد`},{property:'og:description',content:description},{property:'og:type',content:'website'},{name:'twitter:card',content:'summary_large_image'}]}; }

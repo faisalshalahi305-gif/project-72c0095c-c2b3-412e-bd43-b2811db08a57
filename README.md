@@ -1,29 +1,25 @@
-# Welcome to your Lovable project
+# منصة إتقان القواعد
 
-This project was built with [Lovable](https://lovable.dev).
+منصة عربية للتدريب على قواعد القدرات الكمية، مبنية بـ TanStack Start وLovable Cloud.
 
-## Build with Lovable
+## المحتوى والمزايا
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- 187 قاعدة معتمدة مع قوالب حسابية موثقة لتوليد أسئلة متجددة.
+- عشرة اختبارات مستقلة، واختبار مخصص بالنطاق أو الدرس أو القاعدة الفردية.
+- يحدد المستخدم عدد القواعد وإجمالي الأسئلة وعدد الأسئلة لكل قاعدة بنفسه. لا يبدأ الاختبار إلا إذا كان الإجمالي مساوياً لحاصل ضرب العددين وتطابق عدد القواعد المحددة مع الإعداد.
+- عرض رياضي موحد بـ KaTeX للكسور والأسس والجذور والمعادلات في الأسئلة والخيارات والحلول والمراجعة والمفضلة.
+- حفظ الإجابات والنتائج والمفضلة وسجل المحاولات في جلسة خاصة لكل زائر.
+- تحليل إتقان القواعد ونقاط الضعف من المحاولات المكتملة، وتدريب علاجي بأسئلة جديدة من القوالب الموثقة.
+- قياس صامت وتراكمي لوقت السؤال عند الإجابة والتنقل والعودة والإنهاء، مع استبعاد وقت إخفاء الصفحة وتمييز ما يتجاوز 90 ثانية في النتائج.
+- تكتيك الحل السريع يظهر فقط عندما توجد طريقة مختصرة صريحة في نص الحل الموثق.
+- لا يتضمن التطبيق عرض الكتاب أو رفعه أو إدارة القواعد أو استخراجها بالذكاء الاصطناعي.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## التشغيل والتحقق
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+bun install
+bun run dev
+bun run test --maxWorkers=2
 ```
 
-## Built with
-
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+توجد ترحيلات قاعدة البيانات في `drizzle/migrations` وبذور القواعد الأصلية في `.lovable/imports/chapter-one`. تُدار تغييرات المخطط من أدوات Lovable Cloud، وتُنشأ أنواع قاعدة البيانات تلقائياً.

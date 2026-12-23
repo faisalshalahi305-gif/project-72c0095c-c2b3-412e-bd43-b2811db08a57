@@ -1,0 +1,62 @@
+[
+  {
+    "slot": 1,
+    "first_rule": 1,
+    "last_rule": 18,
+    "question_count": 20
+  },
+  {
+    "slot": 2,
+    "first_rule": 19,
+    "last_rule": 37,
+    "question_count": 20
+  },
+  {
+    "slot": 3,
+    "first_rule": 38,
+    "last_rule": 56,
+    "question_count": 20
+  },
+  {
+    "slot": 4,
+    "first_rule": 57,
+    "last_rule": 74,
+    "question_count": 20
+  },
+  {
+    "slot": 5,
+    "first_rule": 75,
+    "last_rule": 93,
+    "question_count": 20
+  },
+  {
+    "slot": 6,
+    "first_rule": 94,
+    "last_rule": 112,
+    "question_count": 20
+  },
+  {
+    "slot": 7,
+    "first_rule": 113,
+    "last_rule": 130,
+    "question_count": 20
+  },
+  {
+    "slot": 8,
+    "first_rule": 131,
+    "last_rule": 149,
+    "question_count": 20
+  },
+  {
+    "slot": 9,
+    "first_rule": 150,
+    "last_rule": 168,
+    "question_count": 20
+  },
+  {
+    "slot": 10,
+    "first_rule": 169,
+    "last_rule": 187,
+    "question_count": 20
+  }
+]

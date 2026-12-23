@@ -1,0 +1,83 @@
+{
+  "source": "github",
+  "revision": "45861d50582225d032e91d6e3a561d6728950811",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "GitHub scientific-math-formatter at 45861d50582225d032e91d6e3a561d6728950811",
+      "outcome": "Original training app and design imported; destination-managed configuration preserved",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "schema",
+      "source": "Original 0000/0001/0002 SQL",
+      "outcome": "Applied byte-for-byte to Lovable Cloud; functions and RLS verified",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "records",
+      "source": "Bundled sanitized validated-rules and exam-defaults JSON",
+      "outcome": "187 rules, numbers 1–187, all 187 documented templates; 10 original ranges restored",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "auth",
+      "source": "Original anonymous private sessions",
+      "outcome": "New Cloud anonymous sessions exercised; other session cannot read or modify private attempts",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "old identities and private records",
+      "source": "Not included in GitHub",
+      "outcome": "Not imported",
+      "status": "blocked",
+      "next_action": "Separate export required for old attempts/favorites/identities"
+    },
+    {
+      "capability": "authorization",
+      "source": "Owner-scoped source policies",
+      "outcome": "Read isolation and function write isolation verified with two different sessions",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "Source README explicitly excludes book viewer/uploads",
+      "outcome": "No active upload or book-viewer capability to migrate",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "external providers/public endpoints/callbacks/webhooks/schedules",
+      "source": "Source inspection",
+      "outcome": "None detected; no replacement placeholders added",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "secrets",
+      "source": "Cloud-managed configuration",
+      "outcome": "New destination connection verified without copying source credentials",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "verification",
+      "source": "75 unit tests and actual Playwright flows",
+      "outcome": "All routes at 1280x1800 and 414x761; timing, finish, revisit, remedial uniqueness, documented shortcut and all three database functions checked",
+      "status": "verified",
+      "next_action": "None"
+    },
+    {
+      "capability": "cutover",
+      "source": "Unpublished project",
+      "outcome": "Preview verified; published deployment not exercised",
+      "status": "pending",
+      "next_action": "Publish when desired"
+    }
+  ]
+}
