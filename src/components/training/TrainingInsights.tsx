@@ -13,7 +13,7 @@ export function useInsights() {
 }
 export function PracticeButton({ count, ruleId, disabled = false }: { count: 5 | 10 | 20; ruleId?: string; disabled?: boolean }) {
   const navigate = useNavigate();
-  const practice = useAction(useServerFn(startPractice), result => void navigate({ to: '/quiz/$id', params: { id: result.id } }));
+  const practice = useAction(useServerFn(startPractice), result => void navigate({ to: '/review/$id', params: { id: result.id } }));
   return <button className={ruleId ? 'secondary-button small' : 'primary-button'} disabled={disabled || practice.isPending} onClick={() => practice.mutate({ count, ...(ruleId ? { ruleId } : {}) })}>
     <Target size={16} />{practice.isPending ? 'جاري إعداد الأسئلة…' : ruleId ? 'تدريب هذه القاعدة · ٥ أسئلة' : `تدرب على أخطائي · ${arabic(count)} أسئلة`}
   </button>;

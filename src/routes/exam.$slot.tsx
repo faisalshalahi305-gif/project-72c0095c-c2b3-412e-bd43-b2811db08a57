@@ -25,7 +25,7 @@ function Exam() {
   const [formError, setFormError] = useState<string>();
   const navigate = useNavigate();
   const save = useAction(useServerFn(saveSettings));
-  const start = useAction(useServerFn(startAttempt), result => void navigate({ to: '/quiz/$id', params: { id: result.id } }));
+  const start = useAction(useServerFn(startAttempt), result => void navigate({ to: '/review/$id', params: { id: result.id } }));
 
   const firstN = Number(first ?? setting?.first_rule ?? 1);
   const lastN = Number(last ?? setting?.last_rule ?? 1);

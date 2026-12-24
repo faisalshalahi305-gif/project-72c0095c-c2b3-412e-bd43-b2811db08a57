@@ -26,7 +26,7 @@ function Custom() {
   const [perRule, setPerRule] = useState('');
   const [formError, setFormError] = useState<string>();
   const navigate = useNavigate();
-  const action = useAction(useServerFn(startAttempt), result => void navigate({ to: '/quiz/$id', params: { id: result.id } }));
+  const action = useAction(useServerFn(startAttempt), result => void navigate({ to: '/review/$id', params: { id: result.id } }));
   const allRules = dashboard.data?.rules ?? [];
   const visibleRules = filterRules(allRules, lesson, query);
   const total = Object.values(counts).reduce((sum, count) => sum + count, 0);
